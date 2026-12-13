@@ -1,0 +1,1637 @@
+{
+  "predictions": {
+    "aist_breakdance_inv_f04": {
+      "joints_2d_body12": [
+        [
+          461.95199999999994,
+          222.98399999999998
+        ],
+        [
+          405.024,
+          244.00799999999998
+        ],
+        [
+          472.032,
+          185.97600000000003
+        ],
+        [
+          412.032,
+          310.03200000000004
+        ],
+        [
+          402.048,
+          174.024
+        ],
+        [
+          448.032,
+          345.024
+        ],
+        [
+          468.0,
+          376.9920000000001
+        ],
+        [
+          422.97600000000006,
+          380.01599999999996
+        ],
+        [
+          499.96799999999996,
+          454.03200000000004
+        ],
+        [
+          417.02399999999994,
+          465.984
+        ],
+        [
+          527.0400000000001,
+          508.96799999999996
+        ],
+        [
+          420.0,
+          549.0
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          481.2,
+          309.7
+        ],
+        "right_shoulder": [
+          421.9,
+          338.9
+        ],
+        "left_elbow": [
+          491.7,
+          258.3
+        ],
+        "right_elbow": [
+          429.2,
+          430.6
+        ],
+        "left_wrist": [
+          418.8,
+          241.7
+        ],
+        "right_wrist": [
+          466.7,
+          479.2
+        ],
+        "left_hip": [
+          487.5,
+          523.6
+        ],
+        "right_hip": [
+          440.6,
+          527.8
+        ],
+        "left_knee": [
+          520.8,
+          630.6
+        ],
+        "right_knee": [
+          434.4,
+          647.2
+        ],
+        "left_ankle": [
+          549.0,
+          706.9
+        ],
+        "right_ankle": [
+          437.5,
+          762.5
+        ]
+      },
+      "latency_s": 67.57,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((350,130,590,610)).resize((480,960))\nd=ImageDraw.Draw(im,'RGBA')\nfor i in range(360,590,20):\n x=(i-350)*2\n d.line((x,0,x,960),(50,100,150,60))\n d.text((x,3),str(i),fill='black')\nfor i in range(140,610,20):\n y=(i-130)*2\n d.line((0,y,480,y),(50,100,150,60))\n d.text((2,y),str(i),fill='black')\nP=[[[464,219],[472,185],[402,174],[469,376],[500,455],[527,510]],[[404,245],[402,314],[432,338],[422,380],[416,466],[420,549]]]\nfor side,col in zip(P,['cyan','orange']):\n pts=[((x-350)*2,(y-130)*2) for x,y in side]\n for a,b in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line((pts[a],pts[b]),col,2)\n for x,y in pts:d.ellipse((x-6,y-6,x+6,y+6),outline=col,width=2)\nim.save('overlay.jpg',quality=96)\nprint([[(round(x/0.96,1),round(y/0.72,1)) for x,y in side] for side in P])\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((350,130,590,610)).resize((480,960))\nd=ImageDraw.Draw(im,'RGBA')\nfor i in range(360,590,20):\n x=(i-350)*2\n d.line((x,0,x,960),(50,100,150,60))\n d.text((x,3),str(i),fill='black')\nfor i in range(140,610,20):\n y=(i-130)*2\n d.line((0,y,480,y),(50,100,150,60))\n d.text((2,y),str(i),fill='black')\nP=[[[462,223],[472,186],[402,174],[468,377],[500,454],[527,509]],[[405,244],[412,310],[448,345],[423,380],[417,466],[420,549]]]\nfor side,col in zip(P,['cyan','orange']):\n pts=[((x-350)*2,(y-130)*2) for x,y in side]\n for a,b in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line((pts[a],pts[b]),col,2)\n for x,y in pts:d.ellipse((x-6,y-6,x+6,y+6),outline=col,width=2)\nim.save('overlay.jpg',quality=96)\nprint([[(round(x/0.96,1),round(y/0.72,1)) for x,y in side] for side in P])\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 42995,
+        "cached_input_tokens": 28288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 697,
+        "reasoning_output_tokens": 23
+      }
+    },
+    "aist_breakdance_inv_f02": {
+      "joints_2d_body12": [
+        [
+          350.97600000000006,
+          325.008
+        ],
+        [
+          297.984,
+          331.992
+        ],
+        [
+          393.984,
+          382.03200000000004
+        ],
+        [
+          282.048,
+          368.99999999999994
+        ],
+        [
+          410.97600000000006,
+          442.008
+        ],
+        [
+          271.968,
+          405.0
+        ],
+        [
+          367.968,
+          426.024
+        ],
+        [
+          328.992,
+          418.96799999999996
+        ],
+        [
+          333.024,
+          490.032
+        ],
+        [
+          283.968,
+          468.0
+        ],
+        [
+          338.016,
+          524.016
+        ],
+        [
+          309.02399999999994,
+          559.008
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          365.6,
+          451.4
+        ],
+        "right_shoulder": [
+          310.4,
+          461.1
+        ],
+        "left_elbow": [
+          410.4,
+          530.6
+        ],
+        "right_elbow": [
+          293.8,
+          512.5
+        ],
+        "left_wrist": [
+          428.1,
+          613.9
+        ],
+        "right_wrist": [
+          283.3,
+          562.5
+        ],
+        "left_hip": [
+          383.3,
+          591.7
+        ],
+        "right_hip": [
+          342.7,
+          581.9
+        ],
+        "left_knee": [
+          346.9,
+          680.6
+        ],
+        "right_knee": [
+          295.8,
+          650.0
+        ],
+        "left_ankle": [
+          352.1,
+          727.8
+        ],
+        "right_ankle": [
+          321.9,
+          776.4
+        ]
+      },
+      "latency_s": 70.67,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"/data/xujinhao/projects/astra/.venv/bin/python - <<'PY'\nL=[[350,326],[393,383],[410,444],[367,432],[333,492],[338,525]]\nR=[[297,331],[283,368],[273,409],[325,421],[284,468],[310,560]]\nfrom PIL import Image,ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((230,240,440,610)).resize((630,1110))\nd=ImageDraw.Draw(im,\\\"RGBA\\\")\ndef p(x,y):return ((x-230)*3+1,(y-240)*3+1)\nfor x in range(240,440,20):\n d.line([p(x,240),p(x,610)],fill=(80,120,180,70))\n d.text(p(x,245),str(x),fill=\\\"black\\\")\nfor y in range(260,610,20):\n d.line([p(230,y),p(440,y)],fill=(80,120,180,70))\n d.text(p(231,y),str(y),fill=\\\"black\\\")\nfor side,c in zip([L,R],[\\\"cyan\\\",\\\"orange\\\"]):\n pts=[p(*pt) for pt in side]\n d.line([pts[i] for i in (2,1,0,3,4,5)],fill=c,width=3)\n for x,y in pts:d.ellipse((x-9,y-9,x+9,y+9),outline=c,width=3)\nim.save(\\\"overlay.jpg\\\",quality=95)\nPY\"",
+        "/usr/bin/zsh -lc \"/data/xujinhao/projects/astra/.venv/bin/python - <<'PY'\nL=[[351,325],[394,382],[411,442],[368,426],[333,490],[338,524]]\nR=[[298,332],[282,369],[272,405],[329,419],[284,468],[309,559]]\nfrom PIL import Image,ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((230,240,440,610)).resize((630,1110))\nd=ImageDraw.Draw(im,\\\"RGBA\\\")\ndef p(x,y):return ((x-230)*3+1,(y-240)*3+1)\nfor x in range(240,440,20):\n d.line([p(x,240),p(x,610)],fill=(80,120,180,70))\n d.text(p(x,245),str(x),fill=\\\"black\\\")\nfor y in range(260,610,20):\n d.line([p(230,y),p(440,y)],fill=(80,120,180,70))\n d.text(p(231,y),str(y),fill=\\\"black\\\")\nfor side,c in zip([L,R],[\\\"cyan\\\",\\\"orange\\\"]):\n pts=[p(*pt) for pt in side]\n d.line([pts[i] for i in (2,1,0,3,4,5)],fill=c,width=3)\n for x,y in pts:d.ellipse((x-9,y-9,x+9,y+9),outline=c,width=3)\nim.save(\\\"overlay.jpg\\\",quality=95)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 43477,
+        "cached_input_tokens": 28672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 769,
+        "reasoning_output_tokens": 28
+      }
+    },
+    "aist_breakdance_inv_f07": {
+      "joints_2d_body12": [
+        [
+          621.0048,
+          264.0024
+        ],
+        [
+          563.0015999999999,
+          254.0016
+        ],
+        [
+          635.0016,
+          315.0
+        ],
+        [
+          610.0032,
+          285.9984
+        ],
+        [
+          586.0032,
+          311.9976
+        ],
+        [
+          663.0047999999999,
+          286.99920000000003
+        ],
+        [
+          606.0,
+          367.99920000000003
+        ],
+        [
+          561.0048,
+          364.0032
+        ],
+        [
+          624.9984,
+          454.00319999999994
+        ],
+        [
+          609.0047999999999,
+          454.99680000000006
+        ],
+        [
+          622.0032,
+          533.0015999999999
+        ],
+        [
+          645.0048,
+          523.0008
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          646.88,
+          366.67
+        ],
+        "right_shoulder": [
+          586.46,
+          352.78
+        ],
+        "left_elbow": [
+          661.46,
+          437.5
+        ],
+        "right_elbow": [
+          635.42,
+          397.22
+        ],
+        "left_wrist": [
+          610.42,
+          433.33
+        ],
+        "right_wrist": [
+          690.63,
+          398.61
+        ],
+        "left_hip": [
+          631.25,
+          511.11
+        ],
+        "right_hip": [
+          584.38,
+          505.56
+        ],
+        "left_knee": [
+          651.04,
+          630.56
+        ],
+        "right_knee": [
+          634.38,
+          631.94
+        ],
+        "left_ankle": [
+          647.92,
+          740.28
+        ],
+        "right_ankle": [
+          671.88,
+          726.39
+        ]
+      },
+      "latency_s": 78.86,
+      "tool_calls_count": 3,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((510,180,710,590)).resize((600,1230))\nd=ImageDraw.Draw(im,'RGBA')\ndef pt(x,y):return ((x-510)*3,(y-180)*3)\nfor x in range(520,710,10):\n d.line([pt(x,180),pt(x,590)],(60,160,220,50))\n for y in [190,340,490,580]:d.text(pt(x,y),str(x),'#408aba')\nfor y in range(200,590,10):\n d.line([pt(510,y),pt(710,y)],(60,160,220,50))\n d.text(pt(511,y),str(y),'#408aba')\n\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((510,180,710,590)).resize((600,1230))\nd=ImageDraw.Draw(im,'RGBA')\ndef pt(x,y):return ((x-510)*3,(y-180)*3)\nfor x in range(520,710,10):\n d.line([pt(x,180),pt(x,590)],(60,160,220,50))\n for y in [190,340,490,580]:d.text(pt(x,y),str(x),'#408aba')\nfor y in range(200,590,10):\n d.line([pt(510,y),pt(710,y)],(60,160,220,50))\n d.text(pt(511,y),str(y),'#408aba')\nfor a,c in [([(621,264),(637,314),(586,313),(606,368),(625,454),(622,533)],'#25e593'), ([(562,252),(611,286),(665,288),(560,364),(609,455),(645,523)],'#ff6040')]:\n p=[pt(*q) for q in a]\n d.line([p[i] for i in (2,1,0,3,4,5)],c,3)\n for x,y in p:d.ellipse((x-8,y-8,x+8,y+8),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((510,180,710,590)).resize((600,1230))\nd=ImageDraw.Draw(im,'RGBA')\ndef pt(x,y):return ((x-510)*3,(y-180)*3)\nfor x in range(520,710,10):\n d.line([pt(x,180),pt(x,590)],(60,160,220,50))\n for y in [190,340,490,580]:d.text(pt(x,y),str(x),'#408aba')\nfor y in range(200,590,10):\n d.line([pt(510,y),pt(710,y)],(60,160,220,50))\n d.text(pt(511,y),str(y),'#408aba')\nfor a,c in [([(621,264),(635,315),(586,312),(606,368),(625,454),(622,533)],'#25e593'), ([(563,254),(610,286),(663,287),(561,364),(609,455),(645,523)],'#ff6040')]:\n p=[pt(*q) for q in a]\n d.line([p[i] for i in (2,1,0,3,4,5)],c,3)\n for x,y in p:d.ellipse((x-8,y-8,x+8,y+8),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 56643,
+        "cached_input_tokens": 41472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 823,
+        "reasoning_output_tokens": 52
+      }
+    },
+    "aist_breakdance_inv_f10": {
+      "joints_2d_body12": [
+        [
+          695.0016,
+          237.00240000000002
+        ],
+        [
+          616.0032,
+          211.99679999999998
+        ],
+        [
+          731.0016,
+          253.0008
+        ],
+        [
+          581.0016,
+          198.00000000000003
+        ],
+        [
+          733.9968,
+          201.00240000000002
+        ],
+        [
+          630.0,
+          157.9968
+        ],
+        [
+          649.9968,
+          364.0032
+        ],
+        [
+          611.0016,
+          360.0
+        ],
+        [
+          648.0,
+          444.00239999999997
+        ],
+        [
+          648.9984,
+          437.99760000000003
+        ],
+        [
+          625.9968,
+          523.0008
+        ],
+        [
+          663.0047999999999,
+          516.0024
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          723.96,
+          329.17
+        ],
+        "right_shoulder": [
+          641.67,
+          294.44
+        ],
+        "left_elbow": [
+          761.46,
+          351.39
+        ],
+        "right_elbow": [
+          605.21,
+          275
+        ],
+        "left_wrist": [
+          764.58,
+          279.17
+        ],
+        "right_wrist": [
+          656.25,
+          219.44
+        ],
+        "left_hip": [
+          677.08,
+          505.56
+        ],
+        "right_hip": [
+          636.46,
+          500
+        ],
+        "left_knee": [
+          675,
+          616.67
+        ],
+        "right_knee": [
+          676.04,
+          608.33
+        ],
+        "left_ankle": [
+          652.08,
+          726.39
+        ],
+        "right_ankle": [
+          690.63,
+          716.67
+        ]
+      },
+      "latency_s": 72.06,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"/data/xujinhao/projects/astra/.venv/bin/python - <<'PY'\nL=[[694,237],[733,253],[733,200],[650,364],[653,445],[627,524]]\nR=[[615,212],[580,199],[630,158],[611,360],[648,437],[664,517]]\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((550,130,755,580)).resize((615,1350))\nd=ImageDraw.Draw(im)\ndef pt(x,y):return ((x-550)*3+1,(y-130)*3+1)\nfor x in range(560,755,20):\n for y in range(140,580,20):\n  i,j=pt(x,y);d.point((i,j),'gray')\n  if x==560:d.text((3,j-5),str(y),'black')\n  if y==140:d.text((i-8,3),str(x),'black')\nfor side,c in zip([L,R],['cyan','orange']):\n p=[pt(*a) for a in side]\n d.line([p[i] for i in [2,1,0,3,4,5]],fill=c,width=2)\n for i,j in p:d.ellipse((i-8,j-8,i+8,j+8),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"/data/xujinhao/projects/astra/.venv/bin/python - <<'PY'\nL=[[695,237],[731,253],[734,201],[650,364],[648,444],[626,523]]\nR=[[616,212],[581,198],[630,158],[611,360],[649,438],[663,516]]\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((550,130,755,580)).resize((615,1350))\nd=ImageDraw.Draw(im)\ndef pt(x,y):return ((x-550)*3+1,(y-130)*3+1)\nfor x in range(560,755,20):\n for y in range(140,580,20):\n  i,j=pt(x,y);d.point((i,j),'gray')\n  if x==560:d.text((3,j-5),str(y),'black')\n  if y==140:d.text((i-8,3),str(x),'black')\nfor side,c in zip([L,R],['cyan','orange']):\n p=[pt(*a) for a in side]\n d.line([p[i] for i in [2,1,0,3,4,5]],fill=c,width=2)\n for i,j in p:d.ellipse((i-8,j-8,i+8,j+8),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 43825,
+        "cached_input_tokens": 28800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 759,
+        "reasoning_output_tokens": 43
+      }
+    },
+    "aist_krump_fast_f05": {
+      "joints_2d_body12": [
+        [
+          581.0016,
+          346.0032
+        ],
+        [
+          513.0047999999999,
+          374.99760000000003
+        ],
+        [
+          625.9968,
+          373.9968
+        ],
+        [
+          505.9968,
+          436.9968
+        ],
+        [
+          648.0,
+          405.0
+        ],
+        [
+          522.9984,
+          475.9992
+        ],
+        [
+          556.0032,
+          454.00319999999994
+        ],
+        [
+          521.0016,
+          461.0016
+        ],
+        [
+          594.0,
+          506.0016
+        ],
+        [
+          515.0016,
+          509.99760000000003
+        ],
+        [
+          562.0032,
+          554.9976
+        ],
+        [
+          480.0,
+          591.9984000000001
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          605.21,
+          480.56
+        ],
+        "right_shoulder": [
+          534.38,
+          520.83
+        ],
+        "left_elbow": [
+          652.08,
+          519.44
+        ],
+        "right_elbow": [
+          527.08,
+          606.94
+        ],
+        "left_wrist": [
+          675,
+          562.5
+        ],
+        "right_wrist": [
+          544.79,
+          661.11
+        ],
+        "left_hip": [
+          579.17,
+          630.56
+        ],
+        "right_hip": [
+          542.71,
+          640.28
+        ],
+        "left_knee": [
+          618.75,
+          702.78
+        ],
+        "right_knee": [
+          536.46,
+          708.33
+        ],
+        "left_ankle": [
+          585.42,
+          770.83
+        ],
+        "right_ankle": [
+          500,
+          822.22
+        ]
+      },
+      "latency_s": 64.77,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"/data/xujinhao/projects/astra/.venv/bin/python - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((445,285,675,645)).resize((690,1080))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(450,675,10):\n u=(x-445)*3\n d.line((u,0,u,1080),(100,100,100,55))\n d.text((u,12),str(x),fill='black')\nfor y in range(290,645,10):\n v=(y-285)*3\n d.line((0,v,690,v),(100,100,100,55))\n d.text((0,v),str(y),fill='black')\nfor pts,c in zip([[[580,347],[627,375],[648,406],[559,453],[594,507],[561,556]],[[512,374],[506,435],[524,476],[519,461],[516,511],[478,594]]],[(0,200,255),(255,70,50)]):\n p=[((x-445)*3,(y-285)*3) for x,y in pts]\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p[i],p[j]],c+(165,),3)\n for x,y in p:d.ellipse((x-7,y-7,x+7,y+7),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"/data/xujinhao/projects/astra/.venv/bin/python - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((445,285,675,645)).resize((690,1080))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(450,675,10):\n u=(x-445)*3\n d.line((u,0,u,1080),(100,100,100,55))\n d.text((u,12),str(x),fill='black')\nfor y in range(290,645,10):\n v=(y-285)*3\n d.line((0,v,690,v),(100,100,100,55))\n d.text((0,v),str(y),fill='black')\nfor pts,c in zip([[[581,346],[626,374],[648,405],[556,454],[594,506],[562,555]],[[513,375],[506,437],[523,476],[521,461],[515,510],[480,592]]],[(0,200,255),(255,70,50)]):\n p=[((x-445)*3,(y-285)*3) for x,y in pts]\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p[i],p[j]],c+(165,),3)\n for x,y in p:d.ellipse((x-7,y-7,x+7,y+7),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 43585,
+        "cached_input_tokens": 28672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 755,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "aist_ballet_leap_f06": {
+      "joints_2d_body12": [
+        [
+          547.968,
+          303.984
+        ],
+        [
+          504.96000000000004,
+          310.96799999999996
+        ],
+        [
+          600.0,
+          265.03200000000004
+        ],
+        [
+          511.008,
+          324.0
+        ],
+        [
+          606.048,
+          241.99200000000002
+        ],
+        [
+          525.0239999999999,
+          298.008
+        ],
+        [
+          535.968,
+          400.96799999999996
+        ],
+        [
+          513.024,
+          400.96799999999996
+        ],
+        [
+          568.992,
+          487.008
+        ],
+        [
+          518.016,
+          407.01599999999996
+        ],
+        [
+          546.048,
+          551.016
+        ],
+        [
+          542.016,
+          401.97599999999994
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          570.8,
+          422.2
+        ],
+        "right_shoulder": [
+          526.0,
+          431.9
+        ],
+        "left_elbow": [
+          625.0,
+          368.1
+        ],
+        "right_elbow": [
+          532.3,
+          450.0
+        ],
+        "left_wrist": [
+          631.3,
+          336.1
+        ],
+        "right_wrist": [
+          546.9,
+          413.9
+        ],
+        "left_hip": [
+          558.3,
+          556.9
+        ],
+        "right_hip": [
+          534.4,
+          556.9
+        ],
+        "left_knee": [
+          592.7,
+          676.4
+        ],
+        "right_knee": [
+          539.6,
+          565.3
+        ],
+        "left_ankle": [
+          568.8,
+          765.3
+        ],
+        "right_ankle": [
+          564.6,
+          558.3
+        ]
+      },
+      "latency_s": 80.56,
+      "tool_calls_count": 3,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"cat > check.py <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((460,200,650,590)).resize((570,1170))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return ((x-460)*3,(y-200)*3)\nfor x in range(470,650,10):\n d.line([p(x,200),p(x,590)],(120,155,155,75))\n for y in [201,360,530]:d.text(p(x,y),str(x),fill='gray')\nfor y in range(210,590,10):\n d.line([p(460,y),p(650,y)],(120,155,155,75))\n d.text(p(460,y),str(y),fill='gray')\nim.save('crop.png')\nPY\npython3 check.py\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image\nim=Image.open('input.jpg').crop((480,230,630,520)).resize((750,1450))\nim.point(lambda i:min(i*5,255)).save('light.png')\nPY\"",
+        "/usr/bin/zsh -lc \"cat >> check.py <<'PY'\nfor a,c in [([(548,304),(595,267),(606,241),(538,401),(569,487),(546,551)],'cyan'), ([(505,311),(511,324),(525,298),(513,401),(522,407),(542,402)],'red')]:\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p(*a[i]),p(*a[j])],c,2)\n for x,y in a:\n  u,v=p(x,y)\n  d.ellipse((u-6,v-6,u+6,v+6),outline=c,width=3)\n print([(round(x/.96,1),round(y/.72,1)) for x,y in a])\nim.save('overlay.jpg',quality=95)\nPY\npython3 check.py\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 61406,
+        "cached_input_tokens": 44416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 882,
+        "reasoning_output_tokens": 134
+      }
+    },
+    "aspset_outdoor_jump_f04": {
+      "joints_2d_body12": [
+        [
+          454.0032,
+          268.9992
+        ],
+        [
+          518.9952,
+          271.0008
+        ],
+        [
+          433.9968,
+          322.99920000000003
+        ],
+        [
+          535.9968,
+          325.0008
+        ],
+        [
+          415.49760000000003,
+          370.00079999999997
+        ],
+        [
+          564.0,
+          381.00239999999997
+        ],
+        [
+          470.9952,
+          379.0008
+        ],
+        [
+          505.9968,
+          380.0016
+        ],
+        [
+          478.00320000000005,
+          463.0032
+        ],
+        [
+          510.99839999999995,
+          463.9968
+        ],
+        [
+          478.00320000000005,
+          538.9992
+        ],
+        [
+          502.5024,
+          540.0
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          472.92,
+          373.61
+        ],
+        "right_shoulder": [
+          540.62,
+          376.39
+        ],
+        "left_elbow": [
+          452.08,
+          448.61
+        ],
+        "right_elbow": [
+          558.33,
+          451.39
+        ],
+        "left_wrist": [
+          432.81,
+          513.89
+        ],
+        "right_wrist": [
+          587.5,
+          529.17
+        ],
+        "left_hip": [
+          490.62,
+          526.39
+        ],
+        "right_hip": [
+          527.08,
+          527.78
+        ],
+        "left_knee": [
+          497.92,
+          643.06
+        ],
+        "right_knee": [
+          532.29,
+          644.44
+        ],
+        "left_ankle": [
+          497.92,
+          748.61
+        ],
+        "right_ankle": [
+          523.44,
+          750.0
+        ]
+      },
+      "latency_s": 73.85,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((390,185,585,575)).resize((585,1170))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(400,585,10):\n u=3*(x-390)\n d.line((u,0,u,1170),(255,255,255,50))\n d.text((u,10),str(x))\nfor y in range(190,575,10):\n v=3*(y-185)\n d.line((0,v,585,v),(255,255,255,50))\n d.text((0,v),str(y))\nfor side,c in zip([[[455,269],[434,323],[415,370],[471,382],[478,463],[478,539]],[[519,270],[536,326],[564,382],[506,383],[511,464],[503,540]]],['cyan','orange']):\n pts=[((x-390)*3+1,(y-185)*3+1) for x,y in side]\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line((pts[i],pts[j]),c,2)\n for x,y in pts:d.ellipse((x-6,y-6,x+6,y+6),outline=c,width=3)\nim.save('overlay.jpg',quality=95)\nfor side in [[[455,269],[434,323],[415,370],[471,382],[478,463],[478,539]],[[519,270],[536,326],[564,382],[506,383],[511,464],[503,540]]]:print([(round(x/0.96,2),round(y/0.72,2)) for x,y in side])\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((390,185,585,575)).resize((585,1170))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(400,585,10):\n u=3*(x-390)\n d.line((u,0,u,1170),(255,255,255,50))\n d.text((u,10),str(x))\nfor y in range(190,575,10):\n v=3*(y-185)\n d.line((0,v,585,v),(255,255,255,50))\n d.text((0,v),str(y))\nfor side,c in zip([[[454,269],[434,323],[415.5,370],[471,379],[478,463],[478,539]],[[519,271],[536,325],[564,381],[506,380],[511,464],[502.5,540]]],['cyan','orange']):\n pts=[((x-390)*3+1,(y-185)*3+1) for x,y in side]\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line((pts[i],pts[j]),c,2)\n for x,y in pts:d.ellipse((x-6,y-6,x+6,y+6),outline=c,width=3)\nim.save('overlay.jpg',quality=95)\nfor side in [[[454,269],[434,323],[415.5,370],[471,379],[478,463],[478,539]],[[519,271],[536,325],[564,381],[506,380],[511,464],[502.5,540]]]:print([(round(x/0.96,2),round(y/0.72,2)) for x,y in side])\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 41599,
+        "cached_input_tokens": 27392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 702,
+        "reasoning_output_tokens": 31
+      }
+    },
+    "aspset_outdoor_stride_f06": {
+      "joints_2d_body12": [
+        [
+          496.0032,
+          261.0
+        ],
+        [
+          427.9968,
+          264.0024
+        ],
+        [
+          492.9984,
+          318.0024
+        ],
+        [
+          424.0032,
+          319.0032
+        ],
+        [
+          474.0,
+          337.9968
+        ],
+        [
+          426.9984,
+          338.9976
+        ],
+        [
+          483.0048,
+          354.0024
+        ],
+        [
+          441.0048,
+          356.9976
+        ],
+        [
+          450.0,
+          337.0032
+        ],
+        [
+          439.99679999999995,
+          454.00319999999994
+        ],
+        [
+          459.0048,
+          412.99920000000003
+        ],
+        [
+          468.0,
+          535.9968000000001
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          516.67,
+          362.5
+        ],
+        "right_shoulder": [
+          445.83,
+          366.67
+        ],
+        "left_elbow": [
+          513.54,
+          441.67
+        ],
+        "right_elbow": [
+          441.67,
+          443.06
+        ],
+        "left_wrist": [
+          493.75,
+          469.44
+        ],
+        "right_wrist": [
+          444.79,
+          470.83
+        ],
+        "left_hip": [
+          503.13,
+          491.67
+        ],
+        "right_hip": [
+          459.38,
+          495.83
+        ],
+        "left_knee": [
+          468.75,
+          468.06
+        ],
+        "right_knee": [
+          458.33,
+          630.56
+        ],
+        "left_ankle": [
+          478.13,
+          573.61
+        ],
+        "right_ankle": [
+          487.5,
+          744.44
+        ]
+      },
+      "latency_s": 74.23,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nL=[[495,259],[493,319],[470,340],[484,357],[450,338],[460,414]]\nR=[[429,262],[424,321],[429,344],[442,362],[441,455],[469,537]]\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((380,160,540,580)).resize((480,1260))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(390,540,10):\n a=(x-380)*3\n d.line((a,0,a,1260),fill=(255,255,255,45))\n d.text((a,180),str(x))\nfor y in range(170,580,10):\n b=(y-160)*3\n d.line((0,b,480,b),fill=(255,255,255,45))\n d.text((4,b),str(y))\nfor pts,c in zip([L,R],['cyan','orange']):\n p=[((x-380)*3+1,(y-160)*3+1) for x,y in pts]\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p[i],p[j]],fill=c,width=2)\n for a,b in p:d.ellipse((a-6,b-6,a+6,b+6),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nL=[[496,261],[493,318],[474,338],[483,354],[450,337],[459,413]]\nR=[[428,264],[424,319],[427,339],[441,357],[440,454],[468,536]]\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((380,160,540,580)).resize((480,1260))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(390,540,10):\n a=(x-380)*3\n d.line((a,0,a,1260),fill=(255,255,255,45))\n d.text((a,180),str(x))\nfor y in range(170,580,10):\n b=(y-160)*3\n d.line((0,b,480,b),fill=(255,255,255,45))\n d.text((4,b),str(y))\nfor pts,c in zip([L,R],['cyan','orange']):\n p=[((x-380)*3+1,(y-160)*3+1) for x,y in pts]\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p[i],p[j]],fill=c,width=2)\n for a,b in p:d.ellipse((a-6,b-6,a+6,b+6),outline=c,width=3)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 43136,
+        "cached_input_tokens": 38144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 733,
+        "reasoning_output_tokens": 25
+      }
+    },
+    "anticontam_00_aist_breakdance_inv_f02": {
+      "joints_2d_body12": [
+        [
+          562.0032,
+          301.9968
+        ],
+        [
+          514.0032,
+          312.99840000000006
+        ],
+        [
+          582.9984,
+          338.9976
+        ],
+        [
+          491.00160000000005,
+          368.99999999999994
+        ],
+        [
+          598.0031999999999,
+          364.0032
+        ],
+        [
+          486.0,
+          418.0032
+        ],
+        [
+          555.0048,
+          381.00239999999997
+        ],
+        [
+          526.0032,
+          399.00239999999997
+        ],
+        [
+          601.9968000000001,
+          418.0032
+        ],
+        [
+          564.9984,
+          450.0
+        ],
+        [
+          599.0016,
+          499.99680000000006
+        ],
+        [
+          568.0031999999999,
+          477.0
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          585.42,
+          419.44
+        ],
+        "right_shoulder": [
+          535.42,
+          434.72
+        ],
+        "left_elbow": [
+          607.29,
+          470.83
+        ],
+        "right_elbow": [
+          511.46,
+          512.5
+        ],
+        "left_wrist": [
+          622.92,
+          505.56
+        ],
+        "right_wrist": [
+          506.25,
+          580.56
+        ],
+        "left_hip": [
+          578.13,
+          529.17
+        ],
+        "right_hip": [
+          547.92,
+          554.17
+        ],
+        "left_knee": [
+          627.08,
+          580.56
+        ],
+        "right_knee": [
+          588.54,
+          625
+        ],
+        "left_ankle": [
+          623.96,
+          694.44
+        ],
+        "right_ankle": [
+          591.67,
+          662.5
+        ]
+      },
+      "latency_s": 77.85,
+      "tool_calls_count": 3,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((455,220,665,550)).resize((630,990))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return (3*(x-455),3*(y-220))\nfor x in range(460,665,10):\n d.line([p(x,220),p(x,550)],(100,110,150,60))\n for y in [230,540]:d.text(p(x,y),str(x),fill='blue')\nfor y in range(240,540,10):\n d.line([p(455,y),p(665,y)],(100,110,150,60))\n d.text(p(456,y),str(y),fill='blue')\ndef plot(a,b):\n for pts,c in [(a,'cyan'),(b,'orange')]:\n  for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p(*pts[i]),p(*pts[j])],c,2)\n  for pt in pts:\n   x,y=p(*pt);d.ellipse((x-5,y-5,x+5,y+5),outline=c,width=3)\nimfile='overlay.jpg'\n\nim.save(imfile,quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((455,220,665,550)).resize((630,990))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return (3*(x-455),3*(y-220))\nfor x in range(460,665,10):\n d.line([p(x,220),p(x,550)],(100,110,150,60))\n for y in [230,540]:d.text(p(x,y),str(x),fill='blue')\nfor y in range(240,540,10):\n d.line([p(455,y),p(665,y)],(100,110,150,60))\n d.text(p(456,y),str(y),fill='blue')\ndef plot(a,b):\n for pts,c in [(a,'cyan'),(b,'orange')]:\n  for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p(*pts[i]),p(*pts[j])],c,2)\n  for pt in pts:\n   x,y=p(*pt);d.ellipse((x-5,y-5,x+5,y+5),outline=c,width=3)\nimfile='overlay.jpg'\nplot([(560,301),(581,337),(598,363),(554,380),(603,418),(599,500)],[(514,313),(491,367),(486,419),(524,401),(565,449),(568,478)])\nim.save(imfile,quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((455,220,665,550)).resize((630,990))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return (3*(x-455),3*(y-220))\nfor x in range(460,665,10):\n d.line([p(x,220),p(x,550)],(100,110,150,60))\n for y in [230,540]:d.text(p(x,y),str(x),fill='blue')\nfor y in range(240,540,10):\n d.line([p(455,y),p(665,y)],(100,110,150,60))\n d.text(p(456,y),str(y),fill='blue')\ndef plot(a,b):\n for pts,c in [(a,'cyan'),(b,'orange')]:\n  for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p(*pts[i]),p(*pts[j])],c,2)\n  for pt in pts:\n   x,y=p(*pt);d.ellipse((x-5,y-5,x+5,y+5),outline=c,width=3)\nimfile='overlay.jpg'\nplot([[562,302],[583,339],[598,364],[555,381],[602,418],[599,500]],[[514,313],[491,369],[486,418],[526,399],[565,450],[568,477]])\nim.save(imfile,quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 59113,
+        "cached_input_tokens": 43264,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 838,
+        "reasoning_output_tokens": 55
+      }
+    },
+    "anticontam_07_aspset_outdoor_jump_f04": {
+      "joints_2d_body12": [
+        [
+          473.0016,
+          268.9992
+        ],
+        [
+          528.0,
+          281.0016
+        ],
+        [
+          448.00320000000005,
+          312.99840000000006
+        ],
+        [
+          535.9968,
+          328.9968
+        ],
+        [
+          409.99679999999995,
+          355.0032
+        ],
+        [
+          540.9984,
+          374.99760000000003
+        ],
+        [
+          459.0048,
+          364.99679999999995
+        ],
+        [
+          495.00480000000005,
+          373.9968
+        ],
+        [
+          441.0048,
+          429.9984
+        ],
+        [
+          468.9984,
+          438.9984
+        ],
+        [
+          431.0016,
+          500.99760000000003
+        ],
+        [
+          451.99679999999995,
+          506.0016
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          492.71,
+          373.61
+        ],
+        "right_shoulder": [
+          550,
+          390.28
+        ],
+        "left_elbow": [
+          466.67,
+          434.72
+        ],
+        "right_elbow": [
+          558.33,
+          456.94
+        ],
+        "left_wrist": [
+          427.08,
+          493.06
+        ],
+        "right_wrist": [
+          563.54,
+          520.83
+        ],
+        "left_hip": [
+          478.13,
+          506.94
+        ],
+        "right_hip": [
+          515.63,
+          519.44
+        ],
+        "left_knee": [
+          459.38,
+          597.22
+        ],
+        "right_knee": [
+          488.54,
+          609.72
+        ],
+        "left_ankle": [
+          448.96,
+          695.83
+        ],
+        "right_ankle": [
+          470.83,
+          702.78
+        ]
+      },
+      "latency_s": 65.78,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nPTS=[[[472,269],[447,318],[410,355],[459,364],[442,433],[431,502]],[[529,281],[535,329],[541,375],[496,373],[469,440],[452,507]]]\nfrom PIL import Image, ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((380,200,570,540)).resize((760,1360))\nd=ImageDraw.Draw(im,\\\"RGBA\\\")\ndef xy(p):return ((p[0]-380)*4+2,(p[1]-200)*4+2)\nfor x in range(390,570,10):\n d.line((4*(x-380)+2,0,4*(x-380)+2,1360),fill=(255,255,255,45))\n d.text((4*(x-380),180),str(x))\nfor y in range(210,540,10):\n d.line((0,4*(y-200)+2,760,4*(y-200)+2),fill=(255,255,255,45))\n d.text((5,4*(y-200)),str(y))\nfor pts,c in zip(PTS,[(0,255,255),(255,180,0)]):\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line((xy(pts[i]),xy(pts[j])),c,3)\n for p in pts:d.circle(xy(p),8,outline=c,width=3)\nim.save(\\\"overlay.jpg\\\",quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nPTS=[[[473,269],[448,313],[410,355],[459,365],[441,430],[431,501]],[[528,281],[536,329],[541,375],[495,374],[469,439],[452,506]]]\nfrom PIL import Image, ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((380,200,570,540)).resize((760,1360))\nd=ImageDraw.Draw(im,\\\"RGBA\\\")\ndef xy(p):return ((p[0]-380)*4+2,(p[1]-200)*4+2)\nfor x in range(390,570,10):\n d.line((4*(x-380)+2,0,4*(x-380)+2,1360),fill=(255,255,255,45))\n d.text((4*(x-380),180),str(x))\nfor y in range(210,540,10):\n d.line((0,4*(y-200)+2,760,4*(y-200)+2),fill=(255,255,255,45))\n d.text((5,4*(y-200)),str(y))\nfor pts,c in zip(PTS,[(0,255,255),(255,180,0)]):\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line((xy(pts[i]),xy(pts[j])),c,3)\n for p in pts:d.circle(xy(p),8,outline=c,width=3)\nim.save(\\\"overlay.jpg\\\",quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 44493,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 774,
+        "reasoning_output_tokens": 27
+      }
+    },
+    "coco_occ_01": {
+      "joints_2d_body12": [
+        [
+          158.0,
+          75.0
+        ],
+        [
+          189.0,
+          96.0
+        ],
+        [
+          175.0,
+          145.9875
+        ],
+        [
+          195.0,
+          172.0125
+        ],
+        [
+          224.0,
+          156.0
+        ],
+        [
+          237.0,
+          157.0125
+        ],
+        [
+          119.0,
+          139.9875
+        ],
+        [
+          102.0,
+          157.0125
+        ],
+        [
+          190.0,
+          180.0
+        ],
+        [
+          184.0,
+          225.0
+        ],
+        [
+          92.0,
+          186.0
+        ],
+        [
+          85.0,
+          202.9875
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          316,
+          200
+        ],
+        "right_shoulder": [
+          378,
+          256
+        ],
+        "left_elbow": [
+          350,
+          389.3
+        ],
+        "right_elbow": [
+          390,
+          458.7
+        ],
+        "left_wrist": [
+          448,
+          416
+        ],
+        "right_wrist": [
+          474,
+          418.7
+        ],
+        "left_hip": [
+          238,
+          373.3
+        ],
+        "right_hip": [
+          204,
+          418.7
+        ],
+        "left_knee": [
+          380,
+          480
+        ],
+        "right_knee": [
+          368,
+          600
+        ],
+        "left_ankle": [
+          184,
+          496
+        ],
+        "right_ankle": [
+          170,
+          541.3
+        ]
+      },
+      "latency_s": 73.06,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((40,20,280,260)).resize((960,960))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return ((x-40)*4,(y-20)*4)\nfor i in range(40,280,10):\n d.line([p(i,20),p(i,260)],fill=(255,255,0,65))\n d.text(p(i,40),str(i))\nfor i in range(20,260,10):\n d.line([p(40,i),p(280,i)],fill=(255,255,0,65))\n d.text(p(42,i),str(i))\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open('input.jpg').crop((40,20,280,260)).resize((960,960))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return ((x-40)*4,(y-20)*4)\nL=[(160,79),(175,146),(224,156),(115,138),(192,178),(92,186)]\nR=[(189,96),(195,172),(238,158),(102,157),(184,225),(83,204)]\nfor pts,c in [(L,(0,255,180,210)),(R,(255,65,55,210))]:\n a,b,w,h,k,f=[p(*z) for z in pts]\n d.line([w,b,a,h,k,f],fill=c,width=5)\n for x,y in [a,b,w,h,k,f]:d.ellipse((x-10,y-10,x+10,y+10),fill=c,outline='white',width=2)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 42660,
+        "cached_input_tokens": 27392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 669,
+        "reasoning_output_tokens": 68
+      }
+    },
+    "coco_occ_00": {
+      "joints_2d_body12": [
+        [
+          640.0,
+          183.984
+        ],
+        [
+          633.984,
+          187.008
+        ],
+        [
+          638.976,
+          235.008
+        ],
+        [
+          635.008,
+          237.984
+        ],
+        [
+          604.992,
+          192.0
+        ],
+        [
+          612.992,
+          228.0
+        ],
+        [
+          640.0,
+          270.0
+        ],
+        [
+          628.992,
+          266.016
+        ],
+        [
+          564.0319999999999,
+          291.984
+        ],
+        [
+          555.008,
+          278.016
+        ],
+        [
+          518.976,
+          338.016
+        ],
+        [
+          566.976,
+          348.0
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          1000,
+          383.3
+        ],
+        "right_shoulder": [
+          990.6,
+          389.6
+        ],
+        "left_elbow": [
+          998.4,
+          489.6
+        ],
+        "right_elbow": [
+          992.2,
+          495.8
+        ],
+        "left_wrist": [
+          945.3,
+          400
+        ],
+        "right_wrist": [
+          957.8,
+          475
+        ],
+        "left_hip": [
+          1000,
+          562.5
+        ],
+        "right_hip": [
+          982.8,
+          554.2
+        ],
+        "left_knee": [
+          881.3,
+          608.3
+        ],
+        "right_knee": [
+          867.2,
+          579.2
+        ],
+        "left_ankle": [
+          810.9,
+          704.2
+        ],
+        "right_ankle": [
+          885.9,
+          725
+        ]
+      },
+      "latency_s": 86.26,
+      "tool_calls_count": 2,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw,ImageEnhance\nim=Image.open(\\\"input.jpg\\\").crop((480,130,640,370)).resize((800,1200))\nim=ImageEnhance.Brightness(im).enhance(2.6)\nd=ImageDraw.Draw(im,\\\"RGBA\\\")\ndef p(x,y):return (round((x-480)*5+2),round((y-130)*5+2))\nfor x in range(490,640,10):\n d.line([p(x,130),p(x,370)],(255,255,255,60))\n for y in [150,245,355]: d.text(p(x,y),str(x))\nfor y in range(140,370,10):\n d.line([p(480,y),p(640,y)],(255,255,255,60))\n d.text(p(481,y),str(y))\nim.save(\\\"overlay.jpg\\\",quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw,ImageEnhance\nim=Image.open(\\\"input.jpg\\\").crop((480,130,640,370)).resize((800,1200))\nim=ImageEnhance.Brightness(im).enhance(2.6)\nd=ImageDraw.Draw(im,\\\"RGBA\\\")\ndef p(x,y):return (round((x-480)*5+2),round((y-130)*5+2))\nfor pts,c in [([(670,181),(652,234),(604,192),(670,269),(564,292),(509,344)],'cyan'), ([(634,183),(636,238),(614,231),(637,266),(555,278),(567,348)],'orange')]:\n for i,j in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([p(*pts[i]),p(*pts[j])],c,3)\n for a,b in pts:\n  x,y=p(a,b);d.ellipse((x-9,y-9,x+9,y+9),outline=c,width=4)\nim.save(\\\"overlay.jpg\\\",quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 43154,
+        "cached_input_tokens": 37248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 738,
+        "reasoning_output_tokens": 104
+      }
+    },
+    "coco_occ_02": {
+      "joints_2d_body12": [
+        [
+          604.992,
+          283.008
+        ],
+        [
+          564.992,
+          278.016
+        ],
+        [
+          574.976,
+          355.00800000000004
+        ],
+        [
+          534.976,
+          333.024
+        ],
+        [
+          492.0319999999999,
+          332.016
+        ],
+        [
+          470.01599999999996,
+          327.02399999999994
+        ],
+        [
+          542.016,
+          382.99199999999996
+        ],
+        [
+          510.976,
+          361.008
+        ],
+        [
+          441.024,
+          360.0
+        ],
+        [
+          424.0,
+          343.008
+        ],
+        [
+          401.984,
+          434.016
+        ],
+        [
+          412.99199999999996,
+          421.008
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          945.3,
+          589.6
+        ],
+        "right_shoulder": [
+          882.8,
+          579.2
+        ],
+        "left_elbow": [
+          898.4,
+          739.6
+        ],
+        "right_elbow": [
+          835.9,
+          693.8
+        ],
+        "left_wrist": [
+          768.8,
+          691.7
+        ],
+        "right_wrist": [
+          734.4,
+          681.3
+        ],
+        "left_hip": [
+          846.9,
+          797.9
+        ],
+        "right_hip": [
+          798.4,
+          752.1
+        ],
+        "left_knee": [
+          689.1,
+          750.0
+        ],
+        "right_knee": [
+          662.5,
+          714.6
+        ],
+        "left_ankle": [
+          628.1,
+          904.2
+        ],
+        "right_ankle": [
+          645.3,
+          877.1
+        ]
+      },
+      "latency_s": 90.62,
+      "tool_calls_count": 3,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((350,180,640,480)).resize((1160,1200))\nd=ImageDraw.Draw(im,'RGBA')\nfor x in range(360,640,20):\n a=(x-350)*4\n d.line((a,0,a,1200),fill=(255,255,120,70))\n for y in (190,290,390,460): d.text((a,(y-180)*4),str(x))\nfor y in range(200,480,20):\n b=(y-180)*4\n d.line((0,b,1160,b),fill=(255,255,120,70))\n for x in (355,505,625): d.text(((x-350)*4,b),str(y))\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((350,180,640,480)).resize((1160,1200))\nd=ImageDraw.Draw(im,'RGBA')\nim=im.point(lambda x: 255*(x/255)**0.47)\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image, ImageDraw\nim=Image.open('input.jpg').crop((350,180,640,480)).resize((1160,1200))\nd=ImageDraw.Draw(im,'RGBA')\nL=[(603,283),(575,355),(492,332),(542,389),(441,360),(402,434)]\nR=[(565,278),(534,328),(463,326),(511,361),(424,343),(413,421)]\nim=im.point(lambda x:255*(x/255)**0.65)\nd=ImageDraw.Draw(im,'RGBA')\nfor points,c in [(L,(255,70,50,210)),(R,(0,240,255,210))]:\n p=[((x-350)*4,(y-180)*4) for x,y in points]\n d.line([p[i] for i in [2,1,0,3,4,5]],fill=c,width=4)\n for x,y in p:d.ellipse((x-10,y-10,x+10,y+10),fill=c,outline='white',width=2)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 63496,
+        "cached_input_tokens": 31488,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 824,
+        "reasoning_output_tokens": 88
+      }
+    },
+    "coco_occ_03": {
+      "joints_2d_body12": [
+        [
+          456.0,
+          128.01
+        ],
+        [
+          414.976,
+          130.00749999999996
+        ],
+        [
+          464.0,
+          175.9925
+        ],
+        [
+          433.024,
+          179.98749999999998
+        ],
+        [
+          500.032,
+          179.98749999999998
+        ],
+        [
+          475.00800000000004,
+          188.01999999999998
+        ],
+        [
+          449.98400000000004,
+          202.0025
+        ],
+        [
+          417.98400000000004,
+          211.99
+        ],
+        [
+          515.008,
+          221.0
+        ],
+        [
+          497.02400000000006,
+          224.0175
+        ],
+        [
+          521.984,
+          296.0125
+        ],
+        [
+          492.99199999999996,
+          298.01
+        ]
+      ],
+      "raw_2d_norm1000": {
+        "left_shoulder": [
+          712.5,
+          301.2
+        ],
+        "right_shoulder": [
+          648.4,
+          305.9
+        ],
+        "left_elbow": [
+          725.0,
+          414.1
+        ],
+        "right_elbow": [
+          676.6,
+          423.5
+        ],
+        "left_wrist": [
+          781.3,
+          423.5
+        ],
+        "right_wrist": [
+          742.2,
+          442.4
+        ],
+        "left_hip": [
+          703.1,
+          475.3
+        ],
+        "right_hip": [
+          653.1,
+          498.8
+        ],
+        "left_knee": [
+          804.7,
+          520.0
+        ],
+        "right_knee": [
+          776.6,
+          527.1
+        ],
+        "left_ankle": [
+          815.6,
+          696.5
+        ],
+        "right_ankle": [
+          770.3,
+          701.2
+        ]
+      },
+      "latency_s": 88.67,
+      "tool_calls_count": 4,
+      "commands_run": [
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((360,60,570,370)).resize((840,1240))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return ((x-360)*4+2,(y-60)*4+2)\nfor x in range(370,570,10):\n d.line((p(x,60),p(x,370)),fill=(255,255,255,45))\n for y in [65,155,250,335]:d.text(p(x,y),str(x))\nfor y in range(70,370,10):\n d.line((p(360,y),p(570,y)),fill=(255,255,255,45))\n d.text(p(365,y),str(y))\nim.save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((360,60,570,370)).resize((840,1240))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return ((x-360)*4+2,(y-60)*4+2)\nim=im.point(lambda v:255*(v/255)**0.48)\nim.save(\\\"overlay.jpg\\\",quality=98)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image\nImage.open('input.jpg').crop((280,75,620,385)).resize((1020,930)).point(lambda v:255*(v/255)**.68).save('overlay.jpg',quality=96)\nPY\"",
+        "/usr/bin/zsh -lc \"python3 - <<'PY'\nfrom PIL import Image,ImageDraw\nim=Image.open(\\\"input.jpg\\\").crop((360,60,570,370)).resize((840,1240))\nd=ImageDraw.Draw(im,'RGBA')\ndef p(x,y):return ((x-360)*4+2,(y-60)*4+2)\nfor x in range(370,570,10):\n d.line((p(x,60),p(x,370)),fill=(255,255,255,45))\n for y in [65,155,250,335]:d.text(p(x,y),str(x))\nfor y in range(70,370,10):\n d.line((p(360,y),p(570,y)),fill=(255,255,255,45))\n d.text(p(365,y),str(y))\nfor side,c in [([(414,132),(433,180),(474,187),(418,212),(498,231),(493,298)],'red'), ([(461,133),(465,177),(500,180),(450,202),(515,221),(522,296)],'cyan')]:\n pts=[p(*q) for q in side]\n for a,b in [(0,1),(1,2),(0,3),(3,4),(4,5)]:d.line([pts[a],pts[b]],c,3)\n for x,y in pts:d.ellipse((x-7,y-7,x+7,y+7),outline=c,width=4)\nim.save('overlay.jpg',quality=96)\nPY\""
+      ],
+      "audit_violations": [],
+      "usage": {
+        "input_tokens": 79482,
+        "cached_input_tokens": 61056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 979,
+        "reasoning_output_tokens": 186
+      }
+    }
+  },
+  "model": "gpt-6.3-astra",
+  "mode": "agentic_visual_self_check_pil_only",
+  "reasoning_effort": "medium"
+}

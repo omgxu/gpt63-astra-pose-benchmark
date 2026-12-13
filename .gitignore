@@ -1,0 +1,34 @@
+# Python & environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+
+# Third-party datasets & pretrained weights (see README for official download instructions)
+data/
+models/
+
+# Debug QC frames & rendered videos (flagship MP4s hosted on GitHub Releases)
+outputs/video_qc/
+outputs/gt_verify/
+visuals/*.mp4
+
+# Social media drafts (local only)
+report/POST_DRAFTS_X_AND_XHS.md
+
+# Remotion video studio heavy/generated assets & Chromium libs
+video_studio/node_modules/
+video_studio/.libs/
+video_studio/public/fonts/
+video_studio/public/frames/
+video_studio/public/audio/
+video_studio/public/data/studio_data.json
+video_studio/out/
+video_studio/dist/
+
+# OS & editor junk
+.DS_Store
+*.swp
+*.log

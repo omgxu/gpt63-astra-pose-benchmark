@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a269b2-bfe3-7f83-94b9-03ad3d909631"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"joints_2d\":{\"left_shoulder\":[446.9,400.0],\"right_shoulder\":[505.2,381.9],\"left_elbow\":[455.2,475.0],\"right_elbow\":[523.9,447.2],\"left_wrist\":[460.4,544.4],\"right_wrist\":[533.3,502.8],\"left_hip\":[479.2,533.3],\"right_hip\":[515.6,523.6],\"left_knee\":[499.0,623.6],\"right_knee\":[526.0,615.3],\"left_ankle\":[525.0,708.3],\"right_ankle\":[546.9,701.4]}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":13813,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":229,"reasoning_output_tokens":63}}
